@@ -2,9 +2,12 @@ body {
   margin: 0em;
 }
 
-.cover{
-  height:800px;
-  background-image:url(https://cdn.glitch.global/c273c304-d04d-4e85-a7fb-848a7a047e96/1920.jpg?v=1696189092373);
-  color:white;
+.cover {
+  height: 800px;
+  background-image: url(https://cdn.glitch.global/c273c304-d04d-4e85-a7fb-848a7a047e96/1920.jpg?v=1696189092373);
+  color: white;
+  background-size: cover;
+  background-position: center;
+  background-color: rgba(0, 0, 0, 0.3);
+  background-blend-mode: darken;
 }
-
