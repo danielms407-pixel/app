@@ -33,17 +33,22 @@ body {
   min-height:10rem;
 }
 
+.Product-stripe{
+overflow-x:scroll;
+  padding-top:1rem;
+  
+   
+  }
 
 
 
 .stripe-conteiner{
   display:flex;
-  
-   
+    
   }
 
 .stripe-conteiner .card{
-  width:600;
+  width:800;
   flex-shrink:0;
   margin-right:1rem;
   
