@@ -32,3 +32,16 @@ body {
 .card-text{
   min-height:10rem;
 }
+
+.stripe-conteiner{
+  display:flex;
+  flex-direction:row;
+   
+  }
+
+
+
+
+
+
+
