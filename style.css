@@ -79,11 +79,35 @@ height:100%;
   flex-direction: column;
   border-radius: 016px 16px 0;
   background:#FFFFFF;
-  
+    
+}
+
+.list__item{
+  list-style: none;
+  width: 100px;
+  text-align: center;
+  overflow: hidden;
   
 }
 
+.list__item--click{
+  cursor: pointer;
+  }
 
+.list__button{
+  display: flex;
+  align-items: center;
+  gap: 1em;
+  width: 70%;
+  
+  
+  
+  }
+
+
+.list__arrow{
+  margin-left: auto;
+  }
 
 
 
