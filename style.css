@@ -72,6 +72,17 @@ height:100%;
   width: 300px;
 }
 
+.nav__link{
+  color: #303440;
+  display: block;
+  padding: 15px 0;
+  text-decoration: none;
+  
+  
+  
+    
+}
+
 .list{
   width: 100px;
   display: flex;
@@ -99,9 +110,7 @@ height:100%;
   align-items: center;
   gap: 1em;
   width: 70%;
-  
-  
-  
+  margin: 0 auto;
   }
 
 
