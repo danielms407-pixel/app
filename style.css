@@ -65,7 +65,7 @@ height:100%;
 
 .slider-container{
 transform:translatex(0);
-  animacion:slider 3s infinite;
+  animation:slider 10s infinite;
 }
 
 .image-container{
@@ -80,8 +80,28 @@ transform:translatex(0);
 transform:translatex(0);
   }
   
-  100%{
+  20%{
+    transform:translatex(0%);
+  }
+  
+  25%{
     transform:translatex(-100%);
+  }
+  
+  45%{
+    transform:translatex(-100%);
+  }
+  
+  50%{
+    transform:translatex(-200%);
+  }
+  
+  70%{
+    transform:translatex(-200%);
+  }
+  
+  100%{
+    transform:translatex(0);
   }
 }
 
