@@ -31,12 +31,12 @@ body {
   min-height:10rem;
 }
 
-.Product-stripe .slider{
+.Product-stripe, .slider{
 overflow-x:scroll;
   padding-top:1rem;  
   }
 
-.stripe-conteiner .slider-container{
+.stripe-conteiner, .slider-container{
   display:flex;  
   }
 
@@ -60,7 +60,12 @@ height:100%;
 }
 
 .slider{
-  over
+  overflow-x:hidden;  
+}
+
+.slider-container{
+transform:translatex(0);
+  animacion:slider 3s infinite;
 }
 
 .image-container{
@@ -69,6 +74,15 @@ height:100%;
   background-size:cover;
   background-position:center;
   flex-shrink:0;
+}
+@keyframes slider{
+  0%{
+transform:translatex(0);
+  }
+  
+  100%{
+    transform:translatex(-100%);
+  }
 }
 
 
