@@ -65,7 +65,7 @@ height:100%;
 
 .slider-container{
 transform:translatex(0);
-  animation:slider 10s infinite;
+  animation:slider 40s infinite;
 }
 
 .image-container{
