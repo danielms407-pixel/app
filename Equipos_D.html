@@ -11,6 +11,10 @@
       integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T"
       crossorigin="anonymous"
     />
+    <script
+      type="module"
+      src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.4.0/model-viewer.min.js"
+    ></script>
 
     <!-- Enlaces -->
     <link rel="stylesheet" href="/style.css" />
@@ -62,6 +66,8 @@
     </nav>
 
     <section>
+      <model-viewer alt="Neil Armstrong's Spacesuit from the Smithsonian Digitization Programs Office and National Air and Space Museum" src="shared-assets/models/NeilArmstrong.glb" ar environment-image="shared-assets/environments/moon_1k.hdr" poster="shared-assets/models/NeilArmstrong.webp" shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+
       <div class="container mt-5 mb-5" id="Fragi">
         <img
           src="https://cdn.glitch.global/c273c304-d04d-4e85-a7fb-848a7a047e96/QR%20DURO.png?v=1699503654394"
@@ -207,5 +213,8 @@
     >
       <a class="navbar-brand" href="#"></a>
     </nav>
+    
+    <model-viewer class="viewer" alt="Neil Armstrong's Spacesuit from the Smithsonian Digitization Programs Office and National Air and Space Museum" src="https://cdn.glitch.global/c273c304-d04d-4e85-a7fb-848a7a047e96/Mufla.glb?v=1714187921191" ar environment-image="shared-assets/environments/moon_1k.hdr" poster="shared-assets/models/NeilArmstrong.webp" shadow-intensity="1" camera-controls touch-action="pan-y"></model-viewer>
+
   </body>
 </html>
