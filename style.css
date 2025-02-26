@@ -162,6 +162,12 @@ body {
   height: 75px;
 }
 
+.model-container {
+  display: flex;
+  justify-content: center;  /* Centra los modelos */
+  gap: 20px;  /* Espacio entre los modelos */
+  flex-wrap: wrap;  /* Hace que se acomoden en móviles */
+}
 
 
 
